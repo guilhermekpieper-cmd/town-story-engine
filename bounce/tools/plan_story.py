@@ -886,6 +886,8 @@ def build_beat(plan, i):
                 px = S.actor("_spot%d" % len(S.actors), avatar="red", x=on["x"], y=on["y"], yaw=on.get("yaw", 0))
                 px.visible = [(0.0, False)]
                 px.extra = False
+                if on.get("scale"):                  # tamanho da criatura: a camera abre ate caber a cabeca
+                    px.scale_keys = [(-1.0, float(on["scale"]), 0.0)]
                 SI.hold(px, 0.0, dur, kind="dead")
                 subj = px
                 # a spot is usually a small creature: frame it wide from chest height (never inside it)

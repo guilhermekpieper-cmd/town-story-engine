@@ -26,7 +26,7 @@
       -90
      ],
      "scale": 2.2,
-     "style": "gatekeeper:red",
+     "style": "gatekeeper:red:night",
      "walk": [
       [
        "w0",
@@ -109,6 +109,23 @@
    "life": [
     0,
     0
+   ],
+   "look": "night_room",
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w8"
+    }
    ]
   },
   {
@@ -173,7 +190,8 @@
      "az": -25,
      "at": "w7"
     }
-   ]
+   ],
+   "look": "night_room"
   },
   {
    "text": "Then the ground shook. Far away, two red eyes opened.",
@@ -194,7 +212,7 @@
       -90
      ],
      "scale": 1.4,
-     "style": "gatekeeper:red"
+     "style": "gatekeeper:red:night"
     }
    ],
    "do": [
@@ -226,10 +244,11 @@
      "on": {
       "x": -18,
       "y": 1.0,
-      "yaw": -90
+      "yaw": -90,
+      "scale": 1.12
      },
      "size": "wide",
-     "height": "ground",
+     "height": "chest",
      "az": 0,
      "at": "w4"
     },
@@ -237,9 +256,10 @@
      "on": {
       "x": -18,
       "y": 1.0,
-      "yaw": -90
+      "yaw": -90,
+      "scale": 1.12
      },
-     "size": "medium",
+     "size": "wide",
      "height": "chest",
      "az": 0,
      "at": "w9"
@@ -265,7 +285,7 @@
       -90
      ],
      "scale": 1.4,
-     "style": "gatekeeper:red",
+     "style": "gatekeeper:red:night",
      "scale_keys": [
       [
        "w8",
@@ -317,10 +337,11 @@
      "on": {
       "x": -14,
       "y": 1.0,
-      "yaw": -90
+      "yaw": -90,
+      "scale": 1.79
      },
      "size": "wide",
-     "height": "ground",
+     "height": "chest",
      "az": 25,
      "at": "w8"
     }
@@ -345,7 +366,7 @@
       -90
      ],
      "scale": 2.0,
-     "style": "gatekeeper:red",
+     "style": "gatekeeper:red:night",
      "scale_keys": [
       [
        "w7",
@@ -394,10 +415,11 @@
      "on": {
       "x": -20,
       "y": 1.0,
-      "yaw": -90
+      "yaw": -90,
+      "scale": 2.32
      },
      "size": "wide",
-     "height": "ground",
+     "height": "chest",
      "az": 18,
      "at": "w7"
     }
@@ -422,7 +444,7 @@
       -90
      ],
      "scale": 3.2,
-     "style": "gatekeeper:red",
+     "style": "gatekeeper:red:night",
      "walk": [
       [
        "w0",
@@ -474,10 +496,11 @@
      "on": {
       "x": -12,
       "y": 1.0,
-      "yaw": -90
+      "yaw": -90,
+      "scale": 2.55
      },
      "size": "wide",
-     "height": "ground",
+     "height": "chest",
      "az": 15,
      "at": "w10"
     }
@@ -488,14 +511,14 @@
    "set": "neon_street",
    "place": {
     "mia": [
-     4,
+     5,
      0.5,
-     -45
+     50
     ],
     "leo": [
-     -4,
+     -11,
      0.5,
-     45
+     -50
     ]
    },
    "do": [
@@ -510,7 +533,7 @@
      "do": "point",
      "at": "w3",
      "xy": [
-      -4,
+      -11,
       0.5
      ]
     },
@@ -530,7 +553,7 @@
      "on": "mia",
      "size": "medium",
      "height": "chest",
-     "az": 0,
+     "az": 30,
      "at": 0
     },
     {
@@ -561,7 +584,7 @@
       -90
      ],
      "scale": 3.2,
-     "style": "gatekeeper:red"
+     "style": "gatekeeper:red:night"
     }
    ],
    "do": [
@@ -613,10 +636,11 @@
      "on": {
       "x": -18,
       "y": 1.0,
-      "yaw": -90
+      "yaw": -90,
+      "scale": 2.55
      },
      "size": "wide",
-     "height": "ground",
+     "height": "chest",
      "az": 20,
      "at": "w9"
     }
@@ -641,7 +665,7 @@
       -90
      ],
      "scale": 2.4,
-     "style": "gatekeeper",
+     "style": "gatekeeper:night",
      "scale_keys": [
       [
        "w1",
@@ -682,10 +706,11 @@
      "on": {
       "x": -7,
       "y": 1.0,
-      "yaw": -90
+      "yaw": -90,
+      "scale": 1.91
      },
      "size": "wide",
-     "height": "ground",
+     "height": "chest",
      "az": 20,
      "at": 0
     },
@@ -699,5 +724,6 @@
    ]
   }
  ],
- "samples": 8
+ "samples": 12,
+ "caption_y": 0.74
 }

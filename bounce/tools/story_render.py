@@ -95,6 +95,8 @@ pp = os.path.join(clip, "plan.json")                 # o plano pode escolher cor
 opts = json.load(open(pp, encoding="utf8")) if os.path.exists(pp) else {}
 if opts.get("caption_color"):
     post.STYLES["word"]["color"] = tuple(bytes.fromhex(opts["caption_color"]))
+if opts.get("caption_y"):
+    post.STYLES["word"]["base"] = float(opts["caption_y"])
 args.grade = opts.get("grade", args.grade)
 if args.grade != "none":
     import grade
