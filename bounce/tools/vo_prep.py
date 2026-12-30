@@ -57,7 +57,7 @@ def token_times(words, toks):
 
 a = read(raw, SR)
 wj = os.path.join(A, "edge_words.json")        # so vale se for mais novo que o audio (gravacao propria vence)
-EDGE = json.load(open(wj, encoding="utf8")) if os.path.exists(wj) and os.path.getmtime(wj) >= os.path.getmtime(raw) else None
+EDGE = json.load(open(wj, encoding="utf8")) if os.path.exists(wj) and os.path.getmtime(wj) >= os.path.getmtime(raw) - 60 else None
 if EDGE:       # corta silencio das pontas e pausas > max_pause, movendo os tempos junto
     keep, shift, pos = [], [], max(0.0, EDGE[0][1] - 0.02)
     removed = pos

@@ -91,6 +91,11 @@ for i, (name, t0, t1, set_name, fn) in enumerate(story.SEGMENTS):
     for e in bake.get("effects", []):
         if e["kind"] == "sfx":
             sfx.append([round(base + e["t"], 3), e["name"], e.get("gain", 1.0), e.get("dur")])
+pp = os.path.join(clip, "plan.json")                 # o plano pode escolher cor da legenda e o grade
+opts = json.load(open(pp, encoding="utf8")) if os.path.exists(pp) else {}
+if opts.get("caption_color"):
+    post.STYLES["word"]["color"] = tuple(bytes.fromhex(opts["caption_color"]))
+args.grade = opts.get("grade", args.grade)
 if args.grade != "none":
     import grade
     grade.grade_files(pairs, args.grade)
