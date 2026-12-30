@@ -10,6 +10,10 @@ on:
         description: id de uma execucao anterior, para so juntar os trechos dela
         required: false
         default: ""
+      segs:
+        description: com reuse_run, lista dos trechos a redesenhar, ex. [9]
+        required: false
+        default: ""
 permissions:
   contents: write
   actions: read
@@ -41,11 +45,11 @@ jobs:
 
   # video real: cada trecho em uma tarefa propria, ao mesmo tempo (o video tem 10 trechos)
   segments:
-    if: inputs.clip != 'demo' && inputs.reuse_run == ''
+    if: inputs.clip != 'demo' && (inputs.reuse_run == '' || inputs.segs != '')
     strategy:
       fail-fast: false
       matrix:
-        seg: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+        seg: ${{ fromJSON(inputs.segs || '[0,1,2,3,4,5,6,7,8,9]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 340
     steps:
@@ -68,7 +72,7 @@ jobs:
 
   # junta os trechos e publica
   assemble:
-    if: ${{ always() && inputs.clip != 'demo' && (needs.segments.result == 'success' || inputs.reuse_run != '') }}
+    if: ${{ always() && inputs.clip != 'demo' && (needs.segments.result == 'success' || (needs.segments.result == 'skipped' && inputs.reuse_run != '')) }}
     needs: segments
     runs-on: ubuntu-latest
     timeout-minutes: 340
@@ -82,10 +86,17 @@ jobs:
           pip install numpy scipy pillow opencv-python-headless soundfile pocketsphinx edge-tts kokoro-onnx
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libegl1 libgl1 libxi6 libxkbcommon0 libxrender1 libsm6 libice6 libxext6 libx11-6 libxxf86vm1 libxfixes3
       - uses: actions/download-artifact@v4
+        if: inputs.reuse_run != ''
         with:
           pattern: seg-*
-          run-id: ${{ inputs.reuse_run || github.run_id }}
+          path: bounce/clips/${{ inputs.clip }}/segs
+          run-id: ${{ inputs.reuse_run }}
           github-token: ${{ github.token }}
+      # os trechos desta execucao (se houver) entram por cima dos reaproveitados
+      - uses: actions/download-artifact@v4
+        if: needs.segments.result == 'success'
+        with:
+          pattern: seg-*
           path: bounce/clips/${{ inputs.clip }}/segs
       - name: Montar video
         run: bash ci/assemble.sh "${{ inputs.clip }}"

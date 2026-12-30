@@ -660,7 +660,7 @@
     {
      "id": "g",
      "at": [
-      -7,
+      -3,
       1.0,
       -90
      ],
@@ -704,22 +704,46 @@
    "shots": [
     {
      "on": {
-      "x": -7,
+      "x": -3,
       "y": 1.0,
       "yaw": -90,
-      "scale": 1.91
+      "scale": 1.5
      },
      "size": "wide",
      "height": "chest",
-     "az": 20,
+     "az": 35,
      "at": 0
     },
     {
-     "on": "leo",
+     "on": {
+      "x": -0.5,
+      "y": 1.0,
+      "yaw": 0,
+      "scale": 0.9
+     },
      "size": "wide",
      "height": "chest",
-     "az": 25,
-     "at": "w5"
+     "az": 10,
+     "at": "w3"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w11"
+    },
+    {
+     "on": {
+      "x": -0.5,
+      "y": 1.0,
+      "yaw": 0,
+      "scale": 0.9
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 18,
+     "at": "w14"
     }
    ]
   }

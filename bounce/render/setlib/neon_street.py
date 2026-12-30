@@ -147,7 +147,7 @@ def build(rng, lk):
         for dx in (-1.7, 1.7):
             V.box((x + dx, -4.0, 0.6), (0.2, 0.9, 1.0), frame)
     mail = mat("ns_mail", "#2456c9", 0.3)
-    for x in (-6.0, 45.0):
+    for x in (-46.0, 45.0):
         V.box((x, -4.1, 1.5), (1.2, 1.0, 1.8), mail)
         V.box((x, -4.1, 0.45), (0.25, 0.25, 0.5), frame)
     V.build()
