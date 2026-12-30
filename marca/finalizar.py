@@ -57,7 +57,7 @@ def end_card(w, h, path):
 
 def main(src):
     w, h = map(int, probe(src, "stream=width,height", "v:0").split(",")[:2])
-    fps = probe(src, "stream=r_frame_rate", "v:0")
+    fps = probe(src, "stream=r_frame_rate", "v:0").split(",")[0]   # o ffprobe pode deixar uma virgula no fim
     has_audio = bool(probe(src, "stream=index", "a:0"))
     out = os.path.splitext(src)[0] + "_tworuletown.mp4"
     with tempfile.TemporaryDirectory() as t:
