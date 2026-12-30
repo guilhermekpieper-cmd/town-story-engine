@@ -1,0 +1,92 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      clip:
+        description: nome do video (pasta em bounce/clips), ou "demo"
+        required: true
+        default: demo
+permissions:
+  contents: write
+jobs:
+  # video de teste (demo): uma tarefa so
+  render:
+    if: inputs.clip == 'demo'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Instalar dependencias
+        run: |
+          pip install numpy scipy pillow opencv-python-headless soundfile pocketsphinx edge-tts kokoro-onnx bpy
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libegl1 libgl1 libxi6 libxkbcommon0 libxrender1 libsm6 libice6 libxext6 libx11-6 libxxf86vm1 libxfixes3
+      - name: Desenhar video
+        run: bash ci/render.sh "${{ inputs.clip }}"
+      - name: Publicar em Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="video-${{ inputs.clip }}-$(date -u +%Y%m%d-%H%M)"
+          gh release create "$TAG" "bounce/clips/${{ inputs.clip }}/out_tworuletown.mp4" \
+            --repo "$GITHUB_REPOSITORY" --title "$TAG" --notes "Video gerado automaticamente"
+          echo "Link: https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/out_tworuletown.mp4"
+
+  # video real: cada trecho em uma tarefa propria, ao mesmo tempo (o video tem 10 trechos)
+  segments:
+    if: inputs.clip != 'demo'
+    strategy:
+      fail-fast: false
+      matrix:
+        seg: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Instalar dependencias
+        run: |
+          pip install numpy scipy pillow opencv-python-headless soundfile pocketsphinx edge-tts kokoro-onnx bpy
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libegl1 libgl1 libxi6 libxkbcommon0 libxrender1 libsm6 libice6 libxext6 libx11-6 libxxf86vm1 libxfixes3
+      - name: Desenhar trecho ${{ matrix.seg }}
+        run: bash ci/segment.sh "${{ inputs.clip }}" "${{ matrix.seg }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.seg }}
+          path: bounce/clips/${{ inputs.clip }}/segs/${{ matrix.seg }}
+          retention-days: 2
+          if-no-files-found: error
+
+  # junta os trechos e publica
+  assemble:
+    if: inputs.clip != 'demo'
+    needs: segments
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Instalar dependencias
+        run: |
+          pip install numpy scipy pillow opencv-python-headless soundfile pocketsphinx edge-tts kokoro-onnx
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libegl1 libgl1 libxi6 libxkbcommon0 libxrender1 libsm6 libice6 libxext6 libx11-6 libxxf86vm1 libxfixes3
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: seg-*
+          path: bounce/clips/${{ inputs.clip }}/segs
+      - name: Montar video
+        run: bash ci/assemble.sh "${{ inputs.clip }}"
+      - name: Publicar em Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="video-${{ inputs.clip }}-$(date -u +%Y%m%d-%H%M)"
+          gh release create "$TAG" "bounce/clips/${{ inputs.clip }}/out_tworuletown.mp4" \
+            --repo "$GITHUB_REPOSITORY" --title "$TAG" --notes "$(cat bounce/clips/${{ inputs.clip }}/CREDITOS.txt)"
+          echo "Link: https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/out_tworuletown.mp4"

@@ -1,0 +1,491 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "text": "In this town, when you laugh, you float. The bigger the laugh, the higher you go.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -2,
+     0.5,
+     0
+    ],
+    "mia": [
+     5,
+     -1,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": 0,
+     "h": 5
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w12",
+     "h": 9
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w10",
+     "xy": [
+      -2,
+      0.5
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Leo hates this rule, because everything makes him laugh.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w8",
+     "h": 2.5
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "So today he made a promise. No giggles, no matter what.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "think"
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then his best friend Mia walked up with a very silly joke.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -3,
+     1,
+     0
+    ],
+    "mia": [
+     9,
+     1,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3,
+      1
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w9",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Leo covered his mouth and looked at the ground.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -3,
+     1,
+     0
+    ],
+    "mia": [
+     3,
+     1,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "cover",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "nod": 25
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "medium",
+     "az": 15,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "So Mia made a funny face and waved like a chicken.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -3,
+     1,
+     -20
+    ],
+    "mia": [
+     3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mia",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "Leo laughed so hard that he flew high above the park.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -3,
+     1,
+     0
+    ],
+    "mia": [
+     3,
+     1,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w5",
+     "h": 8
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w6",
+     "nod": -20
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "leo",
+     "size": "close",
+     "az": 15,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "medium",
+     "az": -20,
+     "height": "chest",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Mia pointed up at him and could not stop smiling.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -3,
+     1,
+     0
+    ],
+    "mia": [
+     3,
+     1,
+     0
+    ]
+   },
+   "flying": {
+    "leo": 7
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -3,
+      1
+     ]
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mia",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "mia",
+     "size": "close",
+     "az": -10,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "Then she laughed too, and up she went!",
+   "set": "park",
+   "place": {
+    "leo": [
+     -3,
+     1,
+     0
+    ],
+    "mia": [
+     3,
+     1,
+     0
+    ]
+   },
+   "flying": {
+    "leo": 7
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "at": "w4",
+     "h": 7
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Now they are both stuck up there. Follow for a new rule every day.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -3,
+     1,
+     0
+    ],
+    "mia": [
+     3,
+     1,
+     0
+    ]
+   },
+   "flying": {
+    "leo": 7,
+    "mia": 7
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w7"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,671 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "set": "park",
+   "place": {
+    "leo": [
+     -1,
+     1,
+     0
+    ],
+    "mia": [
+     6,
+     -1,
+     30
+    ]
+   },
+   "life": [
+    2,
+    0
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "drop",
+     "at": 0.7,
+     "height": 5,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "get_up",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8+0.3",
+     "pose": "cover"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w9",
+     "name": "sparkle"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "leo",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 15,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "close",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w11",
+     "on": "leo",
+     "size": "medium",
+     "az": -20,
+     "height": "chest"
+    }
+   ],
+   "text": "In this town, when you sneeze, you show up somewhere else. Nobody can choose where."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "life": [
+    0,
+    0
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "think"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": "cover",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "leo",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "close",
+     "az": 18,
+     "height": "chest"
+    }
+   ],
+   "text": "Leo woke up today with a very tickly nose and a really bad cold."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "life": [
+    2,
+    0
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "drop",
+     "at": "w1",
+     "height": 4.5,
+     "face": "shock",
+     "time": 0.5
+    },
+    {
+     "who": "leo",
+     "do": "get_up",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "leo",
+     "size": "wide",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "medium",
+     "az": 25,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "medium",
+     "az": -20,
+     "height": "chest"
+    }
+   ],
+   "text": "He sneezed once and fell right into the school hall."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "life": [
+    2,
+    1
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "cover"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w4",
+     "name": "sparkle"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "leo",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "wide",
+     "az": 25,
+     "height": "chest"
+    }
+   ],
+   "text": "He sneezed again and showed up in the cafeteria."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -3,
+     1,
+     -25
+    ],
+    "mia": [
+     3,
+     1,
+     25
+    ]
+   },
+   "life": [
+    2,
+    0
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "mia",
+     "do": "eat",
+     "at": "w3",
+     "item": "pizza_slice"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mia",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    }
+   ],
+   "text": "His best friend Mia was eating a pizza slice there."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -3,
+     1,
+     -20
+    ],
+    "mia": [
+     3,
+     1,
+     20
+    ]
+   },
+   "life": [
+    1,
+    0
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8",
+     "pose": "facepalm",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mia",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "close",
+     "az": -15,
+     "height": "chest"
+    }
+   ],
+   "text": "Mia asked him to stay, but his nose started to itch."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -1.6,
+     1,
+     0
+    ],
+    "mia": [
+     1.6,
+     1,
+     0
+    ]
+   },
+   "life": [
+    1,
+    0
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "hug",
+     "at": "w3",
+     "to": "leo",
+     "until": "w8+0.6"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 75,
+     "height": "chest"
+    }
+   ],
+   "text": "So Mia grabbed him in a great big hug."
+  },
+  {
+   "set": "park",
+   "place": {
+    "leo": [
+     -4,
+     1,
+     0
+    ],
+    "mia": [
+     4,
+     1,
+     0
+    ]
+   },
+   "life": [
+    1,
+    0
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "drop",
+     "at": "w5",
+     "height": 5,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "drop",
+     "at": "w5+0.15",
+     "height": 5,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 15,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    }
+   ],
+   "text": "Leo sneezed, and they both fell into the park!"
+  },
+  {
+   "set": "park",
+   "place": {
+    "leo": [
+     -3,
+     1,
+     0
+    ],
+    "mia": [
+     3,
+     1,
+     0
+    ]
+   },
+   "life": [
+    2,
+    0
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w7",
+     "pose": "cover",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mia",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "mia",
+     "size": "close",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "text": "Mia laughed, until she felt a tickle in her own nose."
+  },
+  {
+   "set": "park",
+   "place": {
+    "leo": [
+     -3,
+     1,
+     0
+    ],
+    "mia": [
+     3,
+     1,
+     0
+    ]
+   },
+   "life": [
+    2,
+    0
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "vanish",
+     "at": "w5+0.2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": "mia",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w10",
+     "on": "leo",
+     "size": "close",
+     "az": 15,
+     "height": "chest"
+    }
+   ],
+   "text": "Uh oh, here we go again. Follow for a new rule every day."
+  }
+ ]
+}

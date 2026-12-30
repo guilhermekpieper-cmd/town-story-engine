@@ -1,0 +1,404 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you say the word Monday, you fall over. Everybody follows this rule, no exceptions.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -10,
+     0.5,
+     -90
+    ],
+    "mia": [
+     8,
+     -1.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w11"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Leo hates Mondays, so he never says it.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "get_up",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "But his best friend Mia says it all day long, every single day.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -4,
+     0,
+     0
+    ],
+    "mia": [
+     4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      -4,
+      0
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Monday! Monday! Monday!",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -4,
+     0,
+     0
+    ],
+    "mia": [
+     4,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Leo tries to cover his ears, but it doesn't help.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "So he runs to the park, as far away as he can, and sits on a bench.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -12,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      -6,
+      -3
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "sit",
+     "on": "bench2",
+     "at": "w10"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": -90
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He sits down, shaking, and hopes nobody sees him.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -6,
+     -4.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "on": "bench2",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then Mia walks up, smiles, and says it one more time.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -6,
+     -4.6,
+     0
+    ],
+    "mia": [
+     9,
+     -1,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      -3,
+      -3
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "mia",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Leo falls over, right there on the grass.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -6,
+     -4.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Rule number one wins again. Follow for a new rule every day.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -4,
+     -2,
+     0
+    ],
+    "mia": [
+     2,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": "w0",
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  }
+ ]
+}

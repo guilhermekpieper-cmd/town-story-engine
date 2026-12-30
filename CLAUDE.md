@@ -68,3 +68,9 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 | `bounce/render/`, `bounce/render/setlib/` | sets (built-in and saved) |
 | `examples/demo/` | the smallest complete example (script.txt + plan.json) |
 | `assets/` | characters, set models, sounds, textures, fonts |
+
+## Canal TwoRuleTown
+
+Todo video final passa por `python marca/finalizar.py bounce/clips/<name>/out.mp4`, que poe a marca d'agua
+@TwoRuleTown e a tela final com a foto de perfil (`marca/perfil.png`) pedindo para seguir. Publique o arquivo
+`out_tworuletown.mp4`. Videos em ingles.
