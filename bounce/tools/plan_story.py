@@ -474,6 +474,27 @@ def build_beat(plan, i):
         if name in actors:
             actors[name].bug_start = float(st)
             bug_to(actors[name], 0.0, float(st), 0.0)
+    for name, k in (b.get("scale") or {}).items():      # "scale": {"leo": 0.8} = comeca a cena ja encolhido
+        if name in actors:
+            actors[name].scale_keys = [(-1.0, float(k), 0.0)]
+    for name, k in (b.get("scale") or {}).items():      # "scale": {"leo": 0.8} = comeca a cena ja encolhido
+        if name in actors:
+            actors[name].scale_keys = [(-1.0, float(k), 0.0)]
+    for name, k in (b.get("scale") or {}).items():      # "scale": {"leo": 0.8} = comeca a cena ja encolhido
+        if name in actors:
+            actors[name].scale_keys = [(-1.0, float(k), 0.0)]
+    for name, k in (b.get("scale") or {}).items():      # "scale": {"leo": 0.8} = comeca a cena ja encolhido
+        if name in actors:
+            actors[name].scale_keys = [(-1.0, float(k), 0.0)]
+    for name, k in (b.get("scale") or {}).items():      # "scale": {"leo": 0.8} = comeca a cena ja encolhido
+        if name in actors:
+            actors[name].scale_keys = [(-1.0, float(k), 0.0)]
+    for name, k in (b.get("scale") or {}).items():      # "scale": {"leo": 0.8} = comeca a cena ja encolhido
+        if name in actors:
+            actors[name].scale_keys = [(-1.0, float(k), 0.0)]
+    for name, k in (b.get("scale") or {}).items():      # "scale": {"leo": 0.8} = comeca a cena ja encolhido
+        if name in actors:
+            actors[name].scale_keys = [(-1.0, float(k), 0.0)]
     for name, h in (b.get("flying") or {}).items():     # "flying": {"fogg": 5} = starts the beat in the air
         if name in actors:
             actors[name].fly_start = float(h)
@@ -566,6 +587,15 @@ def build_beat(plan, i):
             a.visible = [(0.0, False), (t, True)]
             S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t), 2.5), n=5, area=1.5)
             S.effect(t, "sfx", name="sparkle", gain=0.6)
+            reactions.append((t, a))
+        elif verb == "shrink":                       # {"to": escala (1 = normal), "dur"}: encolhe e fica
+            if not hasattr(a, "scale_keys"):
+                a.scale_keys = []
+            a.scale_keys.append((t, float(d.get("to", 0.7)), d.get("dur", 0.4)))
+            px, py = a.value("root.x", t), a.value("root.y", t)
+            S.effect(t, "sparkle", pos=(px, py, 3.0), n=4, area=1.5)
+            S.effect(t, "dust", pos=(px, py, 0.0), n=8, spread=1.8)
+            S.effect(t, "sfx", name="ui_pop", gain=0.7)
             reactions.append((t, a))
         elif verb == "sink":                         # {"to": depth studs (0 = standing on the floor), "dur"}
             sink_to(a, t, d.get("to", _depth_at(a, t) + d.get("by", 0.3)), d.get("dur", 0.35))

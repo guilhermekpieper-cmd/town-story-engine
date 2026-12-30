@@ -346,6 +346,15 @@ class Actor:
             z = z - g * lowest_point(eul)
         return dict(loc=(x, y, z), yaw=math.radians(p["root.yaw"]), eul=eul, pose=p)
 
+    def scale_at(self, t):
+        """Tamanho do corpo em t (plan_story shrink); 1 = normal."""
+        s = 1.0
+        for t0, val, dur in sorted(getattr(self, "scale_keys", [])):
+            if t <= t0:
+                break
+            s = val if t >= t0 + dur else s + (val - s) * (t - t0) / dur
+        return s
+
     def bounds(self, t, hair=0.6):
         """World-space box of the posed body at t: dict(min=(x,y,z), max=(x,y,z), head=(x,y,z) head centre,
         top=z of the head top incl. a hair/hat allowance). For camera framing of sitting/lying/jumping bodies."""
@@ -357,9 +366,14 @@ class Actor:
         wp = [(lx + px * c - py * s_, ly + px * s_ + py * c, lz + pz) for px, py, pz in pts]
         hx, hy, hz = head
         hw = (lx + hx * c - hy * s_, ly + hx * s_ + hy * c, lz + hz)
+        k = self.scale_at(t)
+        if k != 1.0:                                   # a raiz fica nos pes: escala em torno dela
+            wp = [tuple(o + (q - o) * k for q, o in zip(p, w["loc"])) for p in wp]
+            hw = tuple(o + (q - o) * k for q, o in zip(hw, w["loc"]))
+            hair *= k
         mn = tuple(min(q[i] for q in wp) for i in range(3))
         mx = tuple(max(q[i] for q in wp) for i in range(3))
-        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + 0.6 + hair))
+        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + 0.6 * k + hair))
 
     def event(self, t, name, **data):
         """Record a key moment of a move (e.g. "land", "impact", "contact", "sit", "stop") so cameras and
@@ -654,6 +668,8 @@ class Scene:
                     loc=(x, y, z), yaw=w["yaw"],
                     joints={k: [round(x, 5) for x in v] for k, v in eul.items()},
                     face=a.face_at(t), vis=a.visible_at(t))
+                if getattr(a, "scale_keys", None):
+                    fr["actors"][a.name]["scale"] = round(a.scale_at(t), 4)
                 if getattr(a, "girth_keys", None):                    # belly size 0..1 (plan_story sink/girth)
                     g = 0.0
                     for (t0, val, dur) in sorted(a.girth_keys):

@@ -40,8 +40,39 @@ def write(path, a, sr):
     w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes()); w.close()
 
 
+def token_times(words, toks):
+    """Tempos do edge-tts (por palavra falada) -> um (inicio, fim) por palavra do script, casando letra a letra."""
+    import difflib
+    key = lambda w: "".join(c for c in w.lower() if c.isalnum())
+    src = [(c, s, e) for w, s, e in words for c in key(w)]
+    dst = [(c, i) for i, t in enumerate(toks) for c in key(t)]
+    T = [None] * len(toks)
+    sm = difflib.SequenceMatcher(None, [c for c, *_ in dst], [c for c, *_ in src], autojunk=False)
+    for i, j, n in sm.get_matching_blocks():
+        for k in range(n):
+            ti, (_, s, e) = dst[i + k][1], src[j + k]
+            T[ti] = [s, e] if T[ti] is None else [min(T[ti][0], s), max(T[ti][1], e)]
+    return T
+
+
 a = read(raw, SR)
-a = N.tidy(a, SR, maxp)
+wj = os.path.join(A, "edge_words.json")        # so vale se for mais novo que o audio (gravacao propria vence)
+EDGE = json.load(open(wj, encoding="utf8")) if os.path.exists(wj) and os.path.getmtime(wj) >= os.path.getmtime(raw) else None
+if EDGE:       # corta silencio das pontas e pausas > max_pause, movendo os tempos junto
+    keep, shift, pos = [], [], max(0.0, EDGE[0][1] - 0.02)
+    removed = pos
+    for k, (w, s, e) in enumerate(EDGE):
+        gap = EDGE[k + 1][1] - e if k + 1 < len(EDGE) else 0.0
+        shift.append([w, s - removed, e - removed])
+        if gap > maxp:
+            keep.append((pos, e + maxp / 2))
+            pos = EDGE[k + 1][1] - maxp / 2
+            removed += gap - maxp
+    keep.append((pos, min(len(a) / SR, EDGE[-1][2] + 0.15)))
+    a = np.concatenate([a[int(s * SR):int(e * SR)] for s, e in keep])
+    EDGE = shift
+else:
+    a = N.tidy(a, SR, maxp)
 d0 = len(a) / SR
 speed = min(1.25, max(1.0, d0 / target))
 tight = os.path.join(A, "_tight.wav")
@@ -52,11 +83,15 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tight, "-filter:a", "atempo
 a = read(out48, SR)
 dur = len(a) / SR
 toks = open(script, encoding="utf8").read().split()
-align = N.aligner()
-T = align(a, toks)
-T = N.fill(T, toks, dur)
+if EDGE:
+    T0 = token_times([[w, s / speed, e / speed] for w, s, e in EDGE], toks)
+else:
+    align = N.aligner()
+    T0 = align(a, toks)
+miss = sum(1 for x in T0 if x is None)
+T = N.fill(T0, toks, dur)
 json.dump(dict(words=toks, times=[[round(s, 3), round(e, 3)] for s, e in T], duration=round(dur, 3)),
           open(os.path.join(clip, "timings.json"), "w"), indent=0)
-miss = sum(1 for x in align(a, toks) if x is None)
+print("tempos:", "edge-tts" if EDGE else "pocketsphinx (ingles)")
 print("raw %.1fs  tidy %.1fs  speed %.3f  final %.1fs  words %d  unaligned %d" % (
     len(read(raw, SR)) / SR, d0, speed, dur, len(toks), miss))

@@ -129,7 +129,8 @@ def _hook_action(S, secs=1.0, fps=24):
         p0, g0 = fr[0]["actors"][n]["loc"], fr[0]["actors"][n].get("girth", 0.0)
         for f in fr:
             people = max(people, math.dist(p0, f["actors"][n]["loc"]))
-            size = max(size, abs(f["actors"][n].get("girth", 0.0) - g0))
+            size = max(size, abs(f["actors"][n].get("girth", 0.0) - g0),
+                       abs(f["actors"][n].get("scale", 1.0) - fr[0]["actors"][n].get("scale", 1.0)))
     props = 0.0
     for p in S.props:
         if p.get("path") and len(p["path"]) > 1:

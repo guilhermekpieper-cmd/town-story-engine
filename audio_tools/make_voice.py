@@ -45,7 +45,20 @@ def edge(text, voice, speed, out_dir):
     import edge_tts
     rate = "%+d%%" % round((speed - 1.0) * 100)
     path = os.path.join(out_dir, "vo_raw.mp3")
-    asyncio.run(edge_tts.Communicate(text, voice, rate=rate).save(path))
+    words = []
+
+    async def run():   # edge-tts ignora HTTPS_PROXY sozinho; e guardamos o tempo de cada palavra (serve em qualquer idioma)
+        c = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary",
+                                 proxy=os.environ.get("HTTPS_PROXY") or None)
+        with open(path, "wb") as f:
+            async for ch in c.stream():
+                if ch["type"] == "audio":
+                    f.write(ch["data"])
+                elif ch["type"] == "WordBoundary":      # offset/duration em unidades de 100 ns
+                    words.append([ch["text"], ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7])
+
+    asyncio.run(run())
+    json.dump(words, open(os.path.join(out_dir, "edge_words.json"), "w", encoding="utf8"), ensure_ascii=False)
     if os.path.getsize(path) < 2000:
         raise RuntimeError("Microsoft sent back an empty voice file")
     return path
@@ -106,7 +119,7 @@ def make(clip, provider=None, voice=None, speed=None):
     text = open(os.path.join(clip, "script.txt"), encoding="utf8").read().strip()
     out_dir = os.path.join(clip, "audio")
     os.makedirs(out_dir, exist_ok=True)
-    for old in ("vo_raw.mp3", "vo_raw.wav"):
+    for old in ("vo_raw.mp3", "vo_raw.wav", "edge_words.json"):
         if os.path.exists(os.path.join(out_dir, old)):
             os.remove(os.path.join(out_dir, old))
     order = [provider] + [p for p in ("edge", "kokoro") if p != provider]
