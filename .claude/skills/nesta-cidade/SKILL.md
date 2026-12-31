@@ -17,7 +17,7 @@ Em `settings.json`: `"provider": "edge"` e `"edge_voice": "en-US-AndrewNeural"` 
 
 | Parte | Tempo | O que fazer |
 |---|---|---|
-| Gancho | 0 a 3 s | Comece com "In this town," e a regra mais estranha. Algo grande se move já no primeiro segundo. |
+| Gancho | 0 a 2 s | O primeiro quadro já mostra a consequência acontecendo (alguém encolhendo, voando, sumindo). A primeira fala é "In this town," mais a regra em uma frase. Nada de apresentar cenário ou nomes antes. |
 | Regra | até 12 s | Uma regra só, com a punição, dita em frases curtas. |
 | Protagonista | até 20 s | Alguém com um desejo ou problema ligado à regra. |
 | Escalada | até 45 s | Três tentativas de driblar a regra, cada uma pior que a anterior. |
@@ -58,6 +58,19 @@ Depois de `voice`, abra `timings.json` e confira: todas as palavras presentes, t
    ffmpeg -i bounce/clips/<nome>/out.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -c:a aac -b:a 192k bounce/clips/<nome>/<nome>.mp4
    ```
 3. Entregue o arquivo ao usuário (anexe-o). Diga que você não consegue ouvir o áudio e peça que ele ouça a voz e a sincronia.
+
+## Monetização no YouTube
+
+A política de "conteúdo inautêntico" vale para o canal inteiro. Antes de entregar, confira:
+
+- **Não é molde repetido:** compare com os vídeos anteriores. Regra, conflito, virada, cenário, protagonista e título precisam mudar de verdade, não só uma palavra. Abertura "In this town" igual é permitida se o resto for diferente.
+- **História própria:** nada de roteiro, clipe ou áudio copiado de outro canal.
+- **Coerente:** uma história com começo, meio e fim; sem cenas soltas só para chocar.
+- **Música:** só com licença que permita uso comercial, com o crédito exigido na descrição.
+- **Público infantil:** se o vídeo mirar crianças, avise o usuário para marcar como "conteúdo para crianças" e evite incentivar mau comportamento.
+- **Sem engajamento falso:** nada de views, inscritos ou comentários comprados ou trocados.
+
+Se algum item falhar, corrija antes de entregar. Cumprir a lista não garante aprovação: o canal ainda passa por análise. Requisitos em dezembro de 2026: 1.000 inscritos e 10 milhões de views qualificadas em Shorts em 90 dias, ou 4.000 horas em vídeos longos em 12 meses (Shorts não contam). As regras mudam em 1º de fevereiro de 2027; confira https://support.google.com/youtube/answer/72851 antes de citar números.
 
 ## Cuidados
 
