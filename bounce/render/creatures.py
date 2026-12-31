@@ -143,7 +143,7 @@ def dog(k, coat="#c58a50"):
     k.box((1.2, 0.2, 0.25), (0, 1.0, 2.0), "#ef4444", bevel=0.06)                          # collar
 
 
-def gatekeeper(k, pose="down", red=False):
+def gatekeeper(k, pose="down", red=False, night=False):
     """The maze's Gatekeeper (2026-11-20): a hunched stone giant, mossy, heavy brow, glowing eyes (cyan, or red when
     it hunts), a big nose (it sniffs) and arms so long the fists hang by its ankles. Kid-sized like the other
     creatures: about 7.3 tall at scale 1, so scale 3.5-4.5 makes it 26-33 studs (the maze walls are 36).
@@ -153,6 +153,8 @@ def gatekeeper(k, pose="down", red=False):
     st, st2, moss = "#a2a6aa", "#b3b6b8", "#4f9a3f"
     eye = "#ff2a2a" if red else "#5ef2ff"
     dark = eye                                                         # cracks glow with the eyes (reads at night)
+    if night:                                                          # versao da noite: pedra escura, chifres, dentes
+        st, st2, moss = "#3b3550", "#4a4462", "#241d38"
     for sx in (-1, 1):                                                                    # legs + feet
         k.box((1.2, 1.3, 2.4), (sx * 0.8, -0.1, 1.3), st, rough=0.9, bevel=0.12)
         k.box((1.5, 1.9, 0.6), (sx * 0.8, 0.15, 0.3), st2, rough=0.9, bevel=0.12)
@@ -170,6 +172,20 @@ def gatekeeper(k, pose="down", red=False):
     k.box((0.55, 0.7, 0.75), (0, 1.95, 6.55), st, rough=0.9, bevel=0.12)                  # big nose
     k.box((1.3, 0.12, 0.14), (0, 1.77, 6.0), "#2b2f36", rough=0.9, bevel=0.0)                  # stone mouth slit
     k.box((1.2, 1.4, 0.4), (0.2, 0.6, 7.85), moss, rough=0.95, bevel=0.12)                # moss on its head
+    if night:
+        for sx in (-1, 1):                                             # chifres em degraus
+            k.box((0.55, 0.55, 0.9), (sx * 1.15, 0.7, 7.95), "#d8d0c0", rot=(0, sx * 22, 0), rough=0.7, bevel=0.08)
+            k.box((0.4, 0.4, 0.8), (sx * 1.5, 0.7, 8.65), "#d8d0c0", rot=(0, sx * 38, 0), rough=0.7, bevel=0.06)
+            k.box((0.22, 0.22, 0.6), (sx * 1.9, 0.7, 9.15), "#efe8da", rot=(0, sx * 55, 0), rough=0.7, bevel=0.04)
+            for j, z in enumerate((6.9, 6.2, 5.5)):                    # espinhos nas costas
+                k.box((0.3, 0.3, 0.8), (sx * (1.0 + 0.35 * j), -0.6, z + 0.5), "#d8d0c0", rot=(-35, sx * 30, 0),
+                      rough=0.7)
+        k.box((1.7, 0.14, 0.5), (0, 1.79, 6.0), "#12060a", rough=0.9, bevel=0.0)       # boca aberta
+        for j in range(5):
+            x = -0.64 + j * 0.32
+            k.box((0.17, 0.12, 0.22), (x, 1.88, 6.15), "#f4efe2", emit=0.6, bevel=0.02)
+            k.box((0.17, 0.12, 0.18), (x + 0.1, 1.88, 5.85), "#f4efe2", emit=0.6, bevel=0.02)
+        k.box((0.85, 0.14, 0.85), (0, 1.28, 4.85), eye, rot=(10, 45, 0), emit=7.0, bevel=0.05)   # coracao aceso
     for sx, nm in ((-1, "L"), (1, "R")):                                                  # long arms on pivots
         piv = bpy.data.objects.new("gk_arm_" + nm, None)
         bpy.context.scene.collection.objects.link(piv)
@@ -211,7 +227,7 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         dog(k)
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
-        gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
+        gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts, night="night" in opts)
     else:
         raise ValueError("unknown creature style %r" % style_spec)
     k.root.location = loc

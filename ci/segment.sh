@@ -9,6 +9,8 @@ cat > settings.json <<JSON
 {"voice": {"provider": "kokoro"}, "blender": "$ROOT/ci/blender", "render_jobs": 1}
 JSON
 CLIPDIR="$ROOT/bounce/clips/$CLIP"
-SEG="$SEG" python3 bounce/run.py "$CLIPDIR/story.py" --fps 24 --res 1080x1920 --samples 24 \
+# o plano pode pedir menos amostras (cenas noturnas pesadas)
+SAMPLES=$(python3 -c "import json,sys;print(int(json.load(open(sys.argv[1])).get('samples',24)))" "$CLIPDIR/plan.json")
+SEG="$SEG" python3 bounce/run.py "$CLIPDIR/story.py" --fps 24 --res 1080x1920 --samples "$SAMPLES" \
   --quality final --sheet-only --out "$CLIPDIR/segs/$SEG"
 ls "$CLIPDIR/segs/$SEG/frames" | wc -l

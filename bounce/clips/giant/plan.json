@@ -1,0 +1,753 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "mom": "mom"
+ },
+ "caption_color": "ffe633",
+ "grade": "none",
+ "beats": [
+  {
+   "text": "In this town, every lie feeds a giant that comes at night.",
+   "set": "neon_street",
+   "place": {
+    "leo": [
+     2,
+     1.0,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      -24,
+      1.0,
+      -90
+     ],
+     "scale": 2.2,
+     "style": "gatekeeper:red:night",
+     "walk": [
+      [
+       "w0",
+       -10,
+       1.0
+      ]
+     ],
+     "speed": 8
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      14,
+      1.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 8,
+     "at": "w5",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Leo never believed it, until the night he skipped his homework.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w8",
+     "item": "homework"
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_room",
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Mom asked, did you finish it? Leo said yes.",
+   "set": "bedroom",
+   "place": {
+    "mom": [
+     -2.6,
+     0.3,
+     -50
+    ],
+    "leo": [
+     2.4,
+     0.3,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      2.4,
+      0.3
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": "w7"
+    }
+   ],
+   "look": "night_room"
+  },
+  {
+   "text": "Then the ground shook. Far away, two red eyes opened.",
+   "set": "neon_street",
+   "place": {
+    "leo": [
+     8,
+     1.0,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      -18,
+      1.0,
+      -90
+     ],
+     "scale": 1.4,
+     "style": "gatekeeper:red:night"
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -18,
+      "y": 1.0,
+      "yaw": -90,
+      "scale": 1.12
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    },
+    {
+     "on": {
+      "x": -18,
+      "y": 1.0,
+      "yaw": -90,
+      "scale": 1.12
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "He told the monster he was not scared. It grew.",
+   "set": "neon_street",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      -14,
+      1.0,
+      -90
+     ],
+     "scale": 1.4,
+     "style": "gatekeeper:red:night",
+     "scale_keys": [
+      [
+       "w8",
+       1.0
+      ],
+      [
+       "w9+0.3",
+       1.6
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -14,
+      1.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -14,
+      "y": 1.0,
+      "yaw": -90,
+      "scale": 1.79
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 25,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "He said it was his sister's homework. It grew again.",
+   "set": "neon_street",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      -26,
+      1.0,
+      -90
+     ],
+     "scale": 2.0,
+     "style": "gatekeeper:red:night",
+     "scale_keys": [
+      [
+       "w7",
+       1.0
+      ],
+      [
+       "w8+0.3",
+       1.45
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -20,
+      "y": 1.0,
+      "yaw": -90,
+      "scale": 2.32
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 18,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Every window went quiet. Leo ran, but each lie made it taller than the houses.",
+   "set": "neon_street",
+   "place": {
+    "leo": [
+     -2,
+     1.0,
+     -90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      -22,
+      1.0,
+      -90
+     ],
+     "scale": 3.2,
+     "style": "gatekeeper:red:night",
+     "walk": [
+      [
+       "w0",
+       0,
+       1.0
+      ]
+     ],
+     "speed": 4.5
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": "w4",
+     "to": [
+      24,
+      1.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": "w4",
+     "follow": true
+    },
+    {
+     "on": {
+      "x": -12,
+      "y": 1.0,
+      "yaw": -90,
+      "scale": 2.55
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w10"
+    }
+   ]
+  },
+  {
+   "text": "His friend Mia yelled: stop lying, and tell it the truth!",
+   "set": "neon_street",
+   "place": {
+    "mia": [
+     5,
+     0.5,
+     50
+    ],
+    "leo": [
+     -11,
+     0.5,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -11,
+      0.5
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "So Leo stopped, looked up, and shouted: I never did my homework!",
+   "set": "neon_street",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      -18,
+      1.0,
+      -90
+     ],
+     "scale": 3.2,
+     "style": "gatekeeper:red:night"
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w3",
+     "nod": -20
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w9",
+     "item": "homework"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w6"
+    },
+    {
+     "on": {
+      "x": -18,
+      "y": 1.0,
+      "yaw": -90,
+      "scale": 2.55
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "The giant shrank, smiled, and asked for help with its own homework. Follow for more.",
+   "set": "neon_street",
+   "place": {
+    "leo": [
+     3,
+     1.0,
+     90
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "g",
+     "at": [
+      -3,
+      1.0,
+      -25
+     ],
+     "scale": 2.4,
+     "style": "gatekeeper:night",
+     "scale_keys": [
+      [
+       "w1",
+       1.0
+      ],
+      [
+       "w3",
+       0.3
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w5",
+     "item": "homework"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w12"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -3,
+      "y": 1.0,
+      "yaw": -90,
+      "scale": 1.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -0.5,
+      "y": 1.0,
+      "yaw": 0,
+      "scale": 0.9
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 6,
+     "at": "w3"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w11"
+    },
+    {
+     "on": {
+      "x": -0.5,
+      "y": 1.0,
+      "yaw": 0,
+      "scale": 0.9
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -6,
+     "at": "w14"
+    }
+   ]
+  }
+ ],
+ "samples": 12,
+ "caption_y": 0.74
+}

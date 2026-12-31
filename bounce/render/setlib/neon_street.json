@@ -1,0 +1,9 @@
+{
+  "use": "night street, glowing things, mystery, footprints, after dark in town",
+  "look": "neon",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-24, -4, 24, 4],
+  "lanes": [[-60, -2.8, 60, -2.8], [-60, 3.2, 60, 3.2]],
+  "spots": [[-16, -3, 30], [18, -3, -30]]
+}

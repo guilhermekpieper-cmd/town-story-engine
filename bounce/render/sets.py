@@ -89,6 +89,15 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     ambient=dict(color="#b48ad8", strength=0.55),
     sky=[(0.0, "#ffcf8a"), (0.05, "#ff9a62"), (0.2, "#e2607a"), (0.55, "#6a4aa8"), (1.0, "#2d2a6e")],
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
+LOOKS["neon"] = dict(           # rua a noite: luar azul, neblina, muito brilho (bloom)
+    exposure=0.1, sat=1.25, contrast=0.1, lift=(0.0, 0.0, 0.004),
+    bloom=1.0, bloom_threshold=0.75, bloom_size=0.75,
+    haze=dict(color="#22308a", start=28.0, scale=80.0, max=0.85),
+    dof=((18.0, 1.0), (10.0, 4.0), (5.5, 7.0)),
+    sun=dict(energy=0.8, elev=45.0, az=30.0, color="#7f9bff", angle=3.0),
+    ambient=dict(color="#4a55d8", strength=0.55), night=True)
+LOOKS["night_room"] = dict(LOOKS["room"], exposure=-0.35, sat=1.15, contrast=0.1, bloom=0.35, bloom_threshold=0.92,
+                          ambient=dict(color="#4b55c8", strength=0.5), lights=0.6, night=True)
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",
