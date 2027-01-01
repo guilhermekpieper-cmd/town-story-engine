@@ -501,8 +501,8 @@
    "set": "cafeteria",
    "place": {
     "mia": [
-     -2.8,
-     0,
+     -4.5,
+     -2,
      -30
     ],
     "leo": [
@@ -574,17 +574,21 @@
      "at": 0
     },
     {
-     "on": "mia",
-     "size": "close",
+     "on": {
+      "x": 2.4,
+      "y": 0,
+      "yaw": -40
+     },
+     "size": "medium",
      "height": "chest",
-     "az": -15,
+     "az": -12,
      "at": "w8"
     },
     {
      "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": 15,
+     "az": 40,
      "at": "w16"
     }
    ]
