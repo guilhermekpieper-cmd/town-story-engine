@@ -1,0 +1,794 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "mom": "mom"
+ },
+ "caption_color": "ffe633",
+ "caption_y": 0.74,
+ "samples": 12,
+ "beats": [
+  {
+   "text": "In this town, if you lose your temper, you turn into a turkey. No matter who you are.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     1.0,
+     0,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "r",
+     "at": [
+      -12,
+      -4,
+      0
+     ],
+     "scale": 2.2,
+     "walk": [
+      [
+       "w0",
+       12,
+       -4
+      ]
+     ],
+     "speed": 11
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w2",
+     "turn": 40
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 8,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Leo said, easy, I never get mad. Not even a little bit.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "At home, his video game said, you lose. Leo took a deep breath and smiled. Then the game said it again.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "controller",
+     "until": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w11",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w15",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -18,
+     "at": "w5"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w12"
+    }
+   ]
+  },
+  {
+   "text": "At school, his locker would not open. He pulled and he pulled. Leo counted to ten and stayed very calm.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      6,
+      -1
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w12",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w17",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w7"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "at": "w16"
+    }
+   ]
+  },
+  {
+   "text": "Then Mia grabbed the last cookie and ate it right in front of him.",
+   "set": "cafeteria",
+   "place": {
+    "mia": [
+     -2.8,
+     0,
+     -25
+    ],
+    "leo": [
+     2.8,
+     0,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": "w2",
+     "item": "cookie",
+     "until": "w7"
+    },
+    {
+     "who": "mia",
+     "do": "eat",
+     "at": "w7",
+     "item": "cookie"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Leo yelled, that was my cookie! Poof! Leo turned into a turkey.",
+   "set": "cafeteria",
+   "place": {
+    "mia": [
+     -3.4,
+     -0.5,
+     -25
+    ],
+    "leo": [
+     2.6,
+     0,
+     10
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "t1",
+     "at": "leo",
+     "show": "w6",
+     "scale": 1.5
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "leo",
+     "do": "turkey",
+     "at": "w6",
+     "id": "t1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": -20,
+     "at": "w6"
+    },
+    {
+     "on": {
+      "x": 2.6,
+      "y": 0,
+      "yaw": -20
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 22,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "Mia laughed so hard. Leo tried to say sorry, but all that came out was gobble, gobble, gobble.",
+   "set": "cafeteria",
+   "place": {
+    "mia": [
+     -4.6,
+     -1.0,
+     -25
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "t1",
+     "at": [
+      2.4,
+      0,
+      -40
+     ],
+     "scale": 1.5,
+     "pecks": [
+      "w15",
+      "w16",
+      "w17"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w15",
+     0.6
+    ],
+    [
+     "boing",
+     "w16",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 2.4,
+      "y": 0,
+      "yaw": -20
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w4"
+    },
+    {
+     "on": {
+      "x": 2.4,
+      "y": 0,
+      "yaw": -20
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 25,
+     "at": "w14"
+    }
+   ]
+  },
+  {
+   "text": "Mia is a good friend. So she gave him half of a new cookie, and Leo turned back into a boy.",
+   "set": "cafeteria",
+   "place": {
+    "mia": [
+     -2.8,
+     0,
+     -30
+    ],
+    "leo": [
+     2.8,
+     0,
+     30
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "t1",
+     "at": [
+      2.4,
+      0,
+      -40
+     ],
+     "scale": 1.5,
+     "hide": "w16"
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "mia",
+     "do": "give",
+     "at": "w7",
+     "to": "leo",
+     "item": "cookie"
+    },
+    {
+     "who": "leo",
+     "do": "unturkey",
+     "at": "w16",
+     "id": "t1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w16",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": "w8"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w16"
+    }
+   ]
+  },
+  {
+   "text": "At dinner, Mom burned the ham until it was completely black. Mom took a deep breath. She counted to three.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     0,
+     0
+    ],
+    "leo": [
+     4.5,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w11",
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w14",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "wide",
+     "height": "chest",
+     "az": 12,
+     "at": 0
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w5"
+    },
+    {
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w11"
+    }
+   ]
+  },
+  {
+   "text": "Then she yelled, oh no! Poof! A giant turkey stood at the table. Leo could not stop laughing, and that was very lucky. Follow for more.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -1.0,
+     0,
+     0
+    ],
+    "leo": [
+     4.8,
+     1.0,
+     -50
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "m",
+     "at": "mom",
+     "show": "w5",
+     "scale": 3.2,
+     "scale_keys": [
+      [
+       "w5",
+       0.4
+      ],
+      [
+       "w9",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "mom",
+     "do": "turkey",
+     "at": "w5",
+     "id": "m"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w13",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w16"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w13"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -1,
+      "y": 0,
+      "yaw": 0,
+      "scale": 2.4
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w5"
+    },
+    {
+     "on": {
+      "x": -1,
+      "y": 0,
+      "yaw": 0,
+      "scale": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": "w9"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w13"
+    },
+    {
+     "on": {
+      "x": -1,
+      "y": 0,
+      "yaw": 0,
+      "scale": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w19"
+    }
+   ]
+  }
+ ]
+}
