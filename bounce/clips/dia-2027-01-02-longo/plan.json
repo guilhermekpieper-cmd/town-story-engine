@@ -1,0 +1,730 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "mom": "mom"
+ },
+ "caption_color": "ffe633",
+ "caption_y": 0.74,
+ "samples": 12,
+ "beats": [
+  {
+   "text": "In this town, if you stay at the playground too long, you slowly turn into a ladybug. Nobody knows why.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     1.5,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w2",
+     "turn": 40
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w9"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "at": "w16"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "r",
+     "style": "ladybug",
+     "at": [
+      -10,
+      -7,
+      -90
+     ],
+     "scale": 3.0,
+     "walk": [
+      [
+       "w0",
+       11,
+       -7
+      ]
+     ],
+     "speed": 8
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Mom said, come back before dinner. Leo said, five more minutes, please!",
+   "set": "playground",
+   "place": {
+    "mom": [
+     -2.8,
+     0,
+     -30
+    ],
+    "leo": [
+     2.8,
+     0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      2.6,
+      0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8",
+     "pose": "both_arms_up"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w6"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day"
+  },
+  {
+   "text": "He played and he played. Then little red spots started to climb up his arm.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "bug",
+     "at": "w7",
+     "to": 1,
+     "dur": 1.2
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "at": "w6"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w12"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Leo said, that is just paint. Five more minutes! But then two antennae popped out of his head.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "bug",
+     "at": "w14",
+     "to": 2
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w14",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 18,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -18,
+     "at": "w6"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w13"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "bugs": {
+    "leo": 1
+   },
+   "look": "day"
+  },
+  {
+   "text": "Mia pointed and said, Leo, you have antennae! Leo smiled and said, cool, now I look taller.",
+   "set": "playground",
+   "place": {
+    "mia": [
+     -2.8,
+     0,
+     -30
+    ],
+    "leo": [
+     2.8,
+     0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      2.6,
+      0
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w14",
+     "pose": "both_arms_up"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w8"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w13"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "bugs": {
+    "leo": 2
+   },
+   "look": "day"
+  },
+  {
+   "text": "Then the sun went down, and two shiny wings started to buzz on his back.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "bug",
+     "at": "w8",
+     "to": 3
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w11",
+     "yaw": 35
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": -25,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w7"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w11"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 2
+   }
+  },
+  {
+   "text": "Leo flew up in the air! He yelled, look at me, I can fly! This is the best day ever!",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w1",
+     "h": 4
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w7"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w13"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "bugs": {
+    "leo": 3
+   }
+  },
+  {
+   "text": "Then he saw Mom down below, holding a warm cookie. Mom said, sorry, cookies are only for boys, not for bugs.",
+   "set": "playground",
+   "place": {
+    "mom": [
+     -3,
+     0.5,
+     -25
+    ],
+    "leo": [
+     2.8,
+     0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w10",
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w3"
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "at": "w9"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "at": "w16"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 3
+   },
+   "flying": {
+    "leo": 2.5
+   }
+  },
+  {
+   "text": "Leo thought about it for one second. Then he shouted, I am coming, Mom!",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "land",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w11",
+     "pose": "both_arms_up"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -18,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w5"
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w8"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "bugs": {
+    "leo": 3
+   },
+   "flying": {
+    "leo": 3
+   }
+  },
+  {
+   "text": "Poof! He was a boy again, and he got his cookie. Now Leo is never late. Well, almost never. Follow for more.",
+   "set": "playground",
+   "place": {
+    "mom": [
+     -4.5,
+     -2,
+     -55
+    ],
+    "leo": [
+     2.4,
+     0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie",
+     "until": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "cure",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "give",
+     "at": "w7",
+     "to": "leo",
+     "item": "cookie"
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": "w11",
+     "item": "cookie"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w16",
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w18"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w6"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 25,
+     "at": "w11"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "at": "w15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 3
+   },
+   "look": "day"
+  }
+ ]
+}
